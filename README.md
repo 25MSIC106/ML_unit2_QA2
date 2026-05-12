@@ -2,7 +2,7 @@
 
 **Name:** Archana.S  
 **Reg No:** 25MSIC106  
-**Subject:** Machine Learning — Analytical & Critical Thinking  
+**Subject:** Machine Learning   
 
 ---
 
